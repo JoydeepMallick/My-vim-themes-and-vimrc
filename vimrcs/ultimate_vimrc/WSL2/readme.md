@@ -11,7 +11,7 @@ Its curated to support unix/linux style
   ```
 - nodejs (follow instructions from website)
 - python (for some code snippets, not mandatory)
-- git
+- git (see online, set global username and email first)
 
 To setup git once to avoid entering passwords (i.e. token as of now) once and use vim fugitive directly use below in wsl terminal
 ```sh
